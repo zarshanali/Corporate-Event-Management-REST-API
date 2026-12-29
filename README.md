@@ -1,3 +1,12 @@
+
+<p align="center">
+  <img
+    src="EventFlow%20API%20Conference%20Banner.png"
+    alt="EventFlow API - Corporate Event Management"
+    width="100%"
+  />
+</p>
+
 <p align="center">
   <img src="assets/eventflow-api-banner.png" alt="EventFlow API — Corporate Events and Employee Registration Backend" width="100%">
 </p>
